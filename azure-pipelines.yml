@@ -21,7 +21,7 @@ steps:
     testResultsFiles: '**/surefire-reports/TEST-*.xml'
     goals: 'package'
 
-- task: PublishCodeCoverageResult@2
+- task: PublishCodeCoverageResults@2
   inputs:
     summaryFileLocation: "$(System.DefaultWorkingDirectory)/**?site/jacoco/jacoco.xml"
     failIfCoverageEmpty: true
